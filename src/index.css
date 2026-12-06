@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --font-hero: "Anton", Impact, "Arial Narrow", sans-serif;
+  --font-hero-serif: "Playfair Display", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: #0A080B;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  font-family: var(--font-hero);
+  background-color: #0A080B;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
